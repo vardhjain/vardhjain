@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-23T21:33:35Z",
+  "fetched_at": "2026-11-24T20:15:01Z",
   "mcp": {
     "commit": "93e95163296b13f37ed62b1e20f1ec9c92ad6cf2",
     "coverage_pct": 94.92,
@@ -8,7 +8,7 @@
     "tests_passed": 285,
     "tools": 29
   },
-  "public_projects": 8,
+  "public_projects": 9,
   "recent": [
     {
       "name": "finos-mcp",
