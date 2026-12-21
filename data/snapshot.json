@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T15:20:19Z",
+  "fetched_at": "2026-12-21T19:14:45Z",
   "mcp": {
     "commit": "93e95163296b13f37ed62b1e20f1ec9c92ad6cf2",
     "coverage_pct": 94.92,
@@ -12,11 +12,11 @@
   "recent": [
     {
       "name": "finos-mcp",
-      "pushed_at": "2026-12-14T23:45:14Z"
+      "pushed_at": "2026-12-21T13:43:37Z"
     },
     {
       "name": "Secondsight",
-      "pushed_at": "2026-12-14T06:33:12Z"
+      "pushed_at": "2026-12-21T06:33:26Z"
     },
     {
       "name": "Ethiclens",
