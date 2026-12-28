@@ -58,14 +58,14 @@ At Swankey, I used session analytics and ML to identify setup friction; the targ
 <!-- PULSE:START -->
 <picture>
   <source media="(max-width: 600px)" srcset="assets/workbench-mobile.svg">
-  <img src="assets/workbench.svg" alt="10 public projects; 29 MCP tools; 285 MCP tests passed; 94.9% coverage. Snapshot 2026-12-27." width="100%">
+  <img src="assets/workbench.svg" alt="10 public projects; 29 MCP tools; 285 MCP tests passed; 94.9% coverage. Snapshot 2026-12-28." width="100%">
 </picture>
 
 **Recently updated projects** (latest repository push, not a new release):
 
-- [finos-mcp](https://github.com/vardhjain/finos-mcp) · 2026-12-27
+- [finos-mcp](https://github.com/vardhjain/finos-mcp) · 2026-12-28
+- [Secondsight](https://github.com/vardhjain/Secondsight) · 2026-12-28
 - [Ethiclens](https://github.com/vardhjain/Ethiclens) · 2026-12-27
-- [Secondsight](https://github.com/vardhjain/Secondsight) · 2026-12-27
 
 [Snapshot data](data/snapshot.json) · [MCP metric source](https://github.com/vardhjain/finos-mcp/blob/metrics/metrics.json) · [Measured commit](https://github.com/vardhjain/finos-mcp/commit/02c8c324eb5ae59449c843914cd1c4044d0d3e02)
   
