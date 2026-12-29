@@ -1,26 +1,26 @@
 {
-  "fetched_at": "2026-12-28T20:11:34Z",
+  "fetched_at": "2026-12-29T17:25:57Z",
   "mcp": {
-    "commit": "02c8c324eb5ae59449c843914cd1c4044d0d3e02",
+    "commit": "058a346924ba0b466c104e761a1e152c8a1b8117",
     "coverage_pct": 94.92,
-    "measured_at": "2026-12-27T07:52:07Z",
+    "measured_at": "2026-12-29T02:59:53Z",
     "tests_failed": 0,
     "tests_passed": 285,
     "tools": 29
   },
-  "public_projects": 10,
+  "public_projects": 9,
   "recent": [
     {
+      "name": "Ethiclens",
+      "pushed_at": "2026-12-29T05:41:49Z"
+    },
+    {
       "name": "finos-mcp",
-      "pushed_at": "2026-12-28T13:27:11Z"
+      "pushed_at": "2026-12-29T03:00:11Z"
     },
     {
       "name": "Secondsight",
       "pushed_at": "2026-12-28T06:33:51Z"
-    },
-    {
-      "name": "Ethiclens",
-      "pushed_at": "2026-12-27T03:49:50Z"
     }
   ]
 }
