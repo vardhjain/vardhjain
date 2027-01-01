@@ -29,7 +29,7 @@ While building the parsers, I found a YAML bug in the upstream framework. My **[
 
 EthicLens helps people check a model for bias, try fixes, and compare the results on held-out data. I wrote the fairness calculations from scratch and checked them against Fairlearn to a **1e-9 tolerance**. Reviewers can sign off on an audit, with a record of what they approved. It supports that review process without certifying legal compliance.
 
-[Try the hosted assistant](https://ethiclens-dun.vercel.app/) · [Explore the methodology](https://vardhjain.github.io/Ethiclens/)
+[Try the Gradio demo](https://huggingface.co/spaces/vardhjain20/Ethiclens) · [Explore the methodology](https://vardhjain.github.io/Ethiclens/)
 
 ### 03 / Does the graph actually help?
 
@@ -58,20 +58,20 @@ At Swankey, I used session data and ML to find where event planners were droppin
 <!-- PULSE:START -->
 <picture>
   <source media="(max-width: 600px)" srcset="assets/workbench-mobile.svg">
-  <img src="assets/workbench.svg" alt="8 public projects; 29 AI-callable tools across 3 MCP servers; 281 MCP tests passed; 94.9% coverage. Snapshot 2026-11-02." width="100%">
+  <img src="assets/workbench.svg" alt="9 public projects; 29 AI-callable tools across 3 MCP servers; 285 MCP tests passed; 94.9% coverage. Snapshot 2027-01-01." width="100%">
 </picture>
 
 finos-mcp exposes **29 AI-callable tools across 3 MCP servers**. These are functions an AI assistant can call to look up a governance control, validate a trade document, or find an FDC3 action.
 
 **Recently updated projects** (by latest repository push):
 
-- [finos-mcp](https://github.com/vardhjain/finos-mcp) · 2026-10-30
-- [Ethiclens](https://github.com/vardhjain/Ethiclens) · 2026-10-27
-- [graphrag-pubmedqa-ablation](https://github.com/vardhjain/graphrag-pubmedqa-ablation) · 2026-10-27
+- [Ethiclens](https://github.com/vardhjain/Ethiclens) · 2026-12-31
+- [finos-mcp](https://github.com/vardhjain/finos-mcp) · 2026-12-29
+- [Secondsight](https://github.com/vardhjain/Secondsight) · 2026-12-28
 
-[Snapshot data](data/snapshot.json) · [MCP metric source](https://github.com/vardhjain/finos-mcp/blob/metrics/metrics.json) · [Measured commit](https://github.com/vardhjain/finos-mcp/commit/e2a80bbc5664769803350eca5b18c8842c4c9c86)
+[Snapshot data](data/snapshot.json) · [MCP metric source](https://github.com/vardhjain/finos-mcp/blob/metrics/metrics.json) · [Measured commit](https://github.com/vardhjain/finos-mcp/commit/058a346924ba0b466c104e761a1e152c8a1b8117)
   
-MCP run: 2026-10-30; 0 failing tests in that snapshot. Project count excludes forks, archived repositories, and this profile.
+MCP run: 2026-12-29; 0 failing tests in that snapshot. Project count excludes forks, archived repositories, and this profile.
 <!-- PULSE:END -->
 
 <details>
