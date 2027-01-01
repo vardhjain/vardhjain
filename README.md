@@ -65,9 +65,9 @@ finos-mcp exposes **29 AI-callable tools across 3 MCP servers**. These are funct
 
 **Recently updated projects** (by latest repository push):
 
+- [Secondsight](https://github.com/vardhjain/Secondsight) · 2027-01-01
 - [Ethiclens](https://github.com/vardhjain/Ethiclens) · 2026-12-31
 - [finos-mcp](https://github.com/vardhjain/finos-mcp) · 2026-12-29
-- [Secondsight](https://github.com/vardhjain/Secondsight) · 2026-12-28
 
 [Snapshot data](data/snapshot.json) · [MCP metric source](https://github.com/vardhjain/finos-mcp/blob/metrics/metrics.json) · [Measured commit](https://github.com/vardhjain/finos-mcp/commit/058a346924ba0b466c104e761a1e152c8a1b8117)
   
