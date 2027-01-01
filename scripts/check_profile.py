@@ -7,6 +7,8 @@ from urllib.parse import unquote, urlsplit
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
+# Any US-style number: optional +1, then 3-3-4 digits with separators or parentheses.
+PHONE = re.compile(r"(?<![\w-])(?:\+?1[ .-]*)?(?:\(\d{3}\)[ .-]*|\d{3}[ .-]+)\d{3}[ .-]+\d{4}(?![\w-])|\+1\d{10}\b")
 
 
 def main():
@@ -25,7 +27,7 @@ def main():
         assert target.is_relative_to(ROOT), f"Link escapes repository: {link}"
         assert target.is_file(), f"Broken local link: {link}"
     assert not re.search(r"mailto:|tel:|\b[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}\b", readme), "Contact detail in README"
-    assert not re.search(r"\+?1[ (.-]+202[ ).-]+867[ .-]+5902", readme), "Phone number in README"
+    assert not PHONE.search(readme), "Phone number in README"
     for path in (ROOT / "assets").glob("*.svg"):
         svg = ET.fromstring(path.read_text(encoding="utf-8"))
         ns = {"s": "http://www.w3.org/2000/svg"}
